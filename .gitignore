@@ -8,6 +8,7 @@ __pycache__/
 
 # Logs
 *.log
+data/demo_logs
 data/logs/
 
 # UI Folder
