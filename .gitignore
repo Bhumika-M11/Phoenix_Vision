@@ -23,6 +23,7 @@ ui/
 # IDE Files
 .vscode/
 .idea/
+.configs/
 
 # System Files
 .DS_Store

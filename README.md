@@ -1,4 +1,4 @@
-# Phoenix Vision – AI-Powered Emergency Landing System
+# Phoenix Vision
 
 ## Overview
 Phoenix Vision is an AI-driven emergency landing assistance system designed for intelligent aircraft monitoring, failure prediction, autonomous path planning, and emergency response simulation using FlightGear. The project combines Machine Learning, Reinforcement Learning, Computer Vision, and real-time telemetry processing to improve aviation safety during critical situations.
