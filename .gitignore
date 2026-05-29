@@ -8,10 +8,13 @@ __pycache__/
 
 # Logs
 *.log
-data/demo_logs
 data/logs/
+demo_logs/
 
-# UI Folder
+# Configs
+configs/
+
+# UI
 ui/
 
 # HTML Files
@@ -23,7 +26,6 @@ ui/
 # IDE Files
 .vscode/
 .idea/
-.configs/
 
 # System Files
 .DS_Store
